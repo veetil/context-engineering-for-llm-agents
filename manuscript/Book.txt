@@ -1,0 +1,5 @@
+chapter_01_accurate_data.md
+chapter_02_ontology.md
+chapter_03_blindspots.md
+paper_expansion_appendix.md
+references.md
